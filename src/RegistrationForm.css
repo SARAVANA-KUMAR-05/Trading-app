@@ -1,0 +1,101 @@
+/* ---------- Page Layout ---------- */
+.registration-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  background-size: cover;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ---------- Card ---------- */
+.registration-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  padding: 40px 30px;
+  border-radius: 12px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #f1f1f1;
+  text-align: center;
+}
+
+/* ---------- Title ---------- */
+.registration-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #00ff9d;
+  text-shadow: 0 0 6px rgba(0, 255, 157, 0.4);
+}
+
+/* ---------- Form ---------- */
+.registration-form .form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.registration-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #d3d3d3;
+  font-size: 14px;
+}
+
+.registration-form input[type="text"],
+.registration-form input[type="email"],
+.registration-form input[type="date"],
+.registration-form input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s ease, background 0.3s ease;
+}
+
+.registration-form input:focus {
+  border-color: #00ff9d;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Button ---------- */
+.register-button {
+  width: 100%;
+  padding: 12px 18px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #00ff9d, #00c6ff);
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.register-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 255, 157, 0.4);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .registration-card {
+    padding: 30px 20px;
+  }
+
+  .registration-title {
+    font-size: 22px;
+  }
+}

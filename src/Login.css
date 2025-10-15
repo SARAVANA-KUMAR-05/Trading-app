@@ -1,0 +1,124 @@
+/* ===== Page Background ===== */
+.login-page {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #0b0f1f 0%, #11182b 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: hidden; /* Prevent accidental scrolling */
+}
+
+/* ===== Card Container ===== */
+.login-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 40px 35px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;       /* Ensures the card never gets too wide */
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  color: #f1f5f9;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-sizing: border-box;
+}
+
+/* ===== Title & Subtitle ===== */
+.login-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #38bdf8;
+}
+
+.login-subtitle {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  margin-bottom: 25px;
+}
+
+/* ===== Form ===== */
+.login-form {
+  display: flex;
+  flex-direction: column; /* Stack inputs and button vertically */
+  gap: 20px;              /* Space between form fields */
+}
+
+.login-form .form-group {
+  text-align: left;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.login-form input {
+  width: 100%; /* Always full width of the card */
+  padding: 12px 14px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f1f5f9;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 8px #38bdf8;
+}
+
+/* ===== Button ===== */
+.login-btn {
+  width: 100%;              /* FULL width of form container */
+  background: #38bdf8;
+  color: #0b0f1f;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-sizing: border-box;
+  display: block;           /* Ensures proper alignment */
+}
+
+.login-btn:hover {
+  background: #60a5fa;
+}
+
+/* ===== Footer ===== */
+.login-footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.register-link {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== Error Message ===== */
+.error-msg {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}

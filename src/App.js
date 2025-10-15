@@ -1,24 +1,23 @@
-import logo from './logo.svg';
+import React from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Login from './Login';
+import RegistrationForm from './RegistrationForm';
+// import LoginSuccess from './LoginSuccess';
+import HomePage from './HomePage';
+import LiveCharts from './LiveCharts';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<RegistrationForm />} />
+        {/* <Route path="/login-success" element={<LoginSuccess />} /> */}
+        <Route path="/live-charts" element={<LiveCharts />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

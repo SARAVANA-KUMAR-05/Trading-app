@@ -1,0 +1,122 @@
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;   /* left, center, right */
+  align-items: center;
+  padding: 12px 30px;
+  width: 100%;
+  background: linear-gradient(90deg, #0b0f1f 0%, #11182b 100%);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  flex-wrap: nowrap;
+  overflow: visible;
+}
+
+/* ===== Left: Logo ===== */
+.header-left .logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #38bdf8;        /* Neon blue */
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* ===== Center: Navigation ===== */
+.header-nav ul {
+  display: flex;
+  gap: 20px;              /* Space between links */
+  list-style: none;
+  margin-right: 50px; /* Add margin to move login button left */
+  margin: 0;
+  padding: 0;
+  flex-wrap: nowrap;
+}
+
+.header-nav li a {
+  text-decoration: none;
+  color: #f1f5f9;         /* Light gray text */
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover & Active effects */
+.header-nav li a:hover,
+.header-nav li a.active {
+  color: #00e0ff;          /* Neon cyan highlight */
+  text-shadow: 0 0 5px #00e0ff;
+}
+
+/* Optional underline animation */
+.header-nav li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #00e0ff;
+  transition: width 0.3s ease;
+}
+
+.header-nav li a:hover::after,
+.header-nav li a.active::after {
+  width: 100%;
+}
+
+/* ===== Right: Login / Profile Button ===== */
+.header-right {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;      /* Prevent login from wrapping */
+}
+
+.login-btn {
+  background: #38bdf8;
+  color: #0b0f1f;
+  padding: 6px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #60a5fa;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .header-nav ul {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;   /* allow wrapping on very small screens */
+    padding: 10px 20px;
+  }
+
+  .header-nav ul {
+    gap: 10px;
+    margin-top: 8px;
+  }
+
+  .login-btn {
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-left .logo {
+    font-size: 1.4rem;
+  }
+  .header-nav li a {
+    font-size: 0.95rem;
+  }
+}
+  
